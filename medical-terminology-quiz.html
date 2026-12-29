@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اختبار المصطلحات الطبية MD 101</title>
+<style>
+:root{--bg:#eef5f4;--card:#fff;--ink:#12302f;--line:#b9d3d0;--main:#0b6e69;--ok:#1d7a3a;--no:#b3261e;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1f1f;--card:#17302f;--ink:#e6f2f1;--line:#335654;--main:#4fc3bb;--ok:#63d184;--no:#ff8a80;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 system-ui,Tahoma,sans-serif}
+main{max-width:620px;margin:auto;padding:16px}
+h1{font-size:1.2rem;margin:0 0 8px}
+progress{width:100%;height:10px;accent-color:var(--main)}
+.q{font-size:1.3rem;font-weight:700;direction:ltr;text-align:left;margin:18px 0}
+button{display:block;width:100%;margin:10px 0;padding:13px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.opt{direction:ltr;text-align:left}
+.ok{border-color:var(--ok);box-shadow:inset 8px 0 var(--ok)}
+.no{border-color:var(--no);box-shadow:inset 8px 0 var(--no)}
+button:disabled{opacity:1;cursor:default}
+.go{background:var(--main);border-color:var(--main);color:var(--bg);font-weight:700}
+.ex{border-top:2px solid var(--line);padding-top:8px}
+.big{font-size:3rem;font-weight:800;text-align:center;color:var(--main)}
+</style>
+</head>
+<body>
+<main>
+<h1>اختبار المصطلحات الطبية MD 101</h1>
+<div id="app">لو الاختبار مظهرش، افتح الملف بمتصفح زي Chrome.</div>
+</main>
+<script>
+// السؤال | الاختيارات (الأول هو الصح) | الشرح
+const D=`Which part usually identifies the organ or body structure?|Root;Prefix;Suffix;Combining vowel|الجذر هو قلب الكلمة.
+The most common combining vowel is:|o;a;u;e|حرف o بيربط الجذر باللاحقة أو بجذر تاني.
+The prefix "brady-" means:|Slow;Around;Above;Fast|brady = بطيء.
+The prefix "tachy-" means:|Fast;Small;Slow;Half|tachy = سريع.
+"Oligo-" means:|Scanty or few;All;Large;Many|Oliguria = قلة البول.
+"Peri-" means:|Around;Between;Under;Inside|Pericardium = الغشاء المحيط بالقلب.
+"Inter-" means inside one structure.|False;True|Inter = بين، و Intra = داخل.
+Which prefix means "below or under"?|Sub-;Exo-;Epi-;Supra-|Sublingual = تحت اللسان.
+"-megaly" means:|Enlargement;Deficiency;Discharge;Paralysis|Hepatomegaly = تضخم الكبد.
+"-penia" means:|Deficiency;Softening;Increase;Pain|penia = نقص.
+"-rrhea" means:|Flow or discharge;Suturing;Surgical repair;Rupture of a bone|Rhinorrhea = سيلان الأنف.
+Which suffix means surgical removal?|-ectomy;-tomy;-plasty;-stomy|ectomy = استئصال.
+"-tomy" means creating a permanent opening.|False;True|tomy = شق، و stomy = فتحة.
+Which suffix means surgical repair?|-plasty;-scopy;-pathy;-graphy|plasty = إصلاح أو تجميل.
+"-graph" is:|The recording instrument;The study of an organ;The record produced;The recording process|graph = الجهاز، و gram = التسجيل.
+"Angi/o" and "vas/o" refer to:|Blood vessel;Nerve;Blood cell;Joint|الأوعية الدموية.
+"Myel/o" can mean:|Spinal cord or bone marrow;Cartilage;Muscle only;Brain only|myel ليها معنيين.
+"Chondr/o" means:|Cartilage;Tendon;Muscle;Bone|chondr = الغضروف.
+"Arthr/o" means bone.|False;True|arthr = مفصل، و oste = عظم.
+"Enter/o" refers to the:|Small intestine;Esophagus;Large intestine;Stomach|enter = الأمعاء الدقيقة.
+"Nephr/o" and "ren/o" refer to the:|Kidney;Bladder;Liver;Lung|الكلية.
+"Chole-" means:|Bile;Sac;Stone;Colon|chole = العصارة الصفراوية.
+"Erythr/o" means:|Red;White;Blue;Black|Erythrocyte = كرة دم حمراء.
+"Leuk/o" means:|White;Blue;Yellow;Red|Leukocyte = كرة دم بيضاء.
+Cyanosis is a bluish skin color due to low:|Oxygen;Calcium;Glucose;Iron only|زرقة بسبب نقص الأكسجين.
+The Greek prefix for four is:|Tetra-;Quadri-;Tri-;Penta-|Tetra يوناني و Quadri لاتيني.
+"bid" means:|Twice a day;Once a day;Four times a day;Three times a day|bid = مرتين يوميًا.
+"prn" means:|As needed;After meals;Before meals;By mouth|prn = عند اللزوم.
+"ac" means after meals.|False;True|ac = قبل الأكل، و pc = بعد الأكل.
+"OD" refers to the:|Right eye;Both eyes;Right ear;Left eye|OD يمين، OS شمال، OU الاتنين.
+Osteomalacia is softening of bones due to deficiency of:|Vitamin D;Vitamin B12;Vitamin K;Vitamin C|لين العظام.
+Osteosarcoma is a benign cartilage tumor.|False;True|هو ورم عظمي خبيث.
+Puncture of a joint to remove fluid:|Arthrocentesis;Osteotomy;Tenorrhaphy;Arthroplasty|بزل المفصل.
+Suturing of a tendon is:|Tenorrhaphy;Myorrhaphy;Tenotomy;Tendonitis|ten = وتر، rrhaphy = خياطة.
+Cutting into a bone is:|Osteotomy;Tenotomy;Osteoma;Osteectomy|tomy = شق.
+Hemiplegia is paralysis of:|One side of the body;One limb only;All four limbs;The lower half|شلل نصفي طولي.
+Loss of ability to speak or understand language:|Aphasia;Aphagia;Aphonia;Apnea|phas = الكلام.
+Surgical incision into the skull:|Craniotomy;Laparotomy;Thoracotomy;Laminectomy|فتح الجمجمة.
+Fixed false beliefs despite evidence are:|Delusions;Hallucinations;Illusions;Delirium|أوهام (ضلالات).
+Hearing voices with no external stimulus is:|Hallucination;Delusion;Delirium;Illusion|هلاوس.
+Abnormally high white blood cell count:|Leukocytosis;Pancytopenia;Erythrocytosis;Leukopenia|زيادة كرات الدم البيضاء.
+Thrombocytopenia is a decrease in:|Platelets;Red cells;Plasma;White cells|نقص الصفائح.
+Enlargement of the spleen is:|Splenomegaly;Splenectomy;Hepatomegaly;Splenitis|تضخم الطحال.
+Chest pain from reduced blood flow to the heart:|Angina pectoris;Hypertension;Bradycardia;Pericarditis|ذبحة صدرية.
+"MI" stands for:|Myocardial infarction;Myocardial infection;Muscle inflammation;Mitral insufficiency|احتشاء عضلة القلب.
+"Phleb/o" refers to:|Vein;Capillary;Artery;Heart|phleb = وريد.
+Blood pressure is measured with a:|Sphygmomanometer;Stethoscope;Bronchoscope;Electrocardiograph|جهاز الضغط.
+Hoarseness of voice is:|Dysphonia;Dysphasia;Dysphagia;Aphonia|بحة الصوت.
+Difficulty swallowing is:|Dysphagia;Dysphasia;Dyspnea;Dysphonia|phag = بلع.
+An artificial opening into the colon is:|Colostomy;Colectomy;Colotomy;Colonoscopy|stomy = فتحة.`.split('\n').map(l=>{const[q,o,e]=l.split('|');return{q,o:o.split(';'),e}});
+const app=document.getElementById('app');
+let list,i,score,wrong;
+const mix=a=>{a=[...a];for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a};
+function el(t,c,x){const e=document.createElement(t);e.className=c;e.textContent=x;app.append(e);return e}
+function start(a){list=a;i=0;score=0;wrong=[];show()}
+function show(){
+  app.textContent='';
+  if(i===list.length)return end();
+  const d=list[i],right=d.o[0];
+  el('div','',`سؤال ${i+1} من ${list.length}، الصح: ${score}`);
+  const p=el('progress','','');p.max=list.length;p.value=i;
+  el('div','q',d.q);
+  const btns=(right==='False'||right==='True'?['True','False']:mix(d.o)).map(t=>{
+    const b=el('button','opt',t);
+    b.onclick=()=>{
+      btns.forEach(x=>{x.disabled=true;if(x.textContent===right)x.classList.add('ok')});
+      if(t===right)score++;else{b.classList.add('no');wrong.push(d)}
+      el('p','ex',(t===right?'إجابة صح. ':'غلط. ')+d.e);
+      const n=el('button','go',i+1===list.length?'اعرض النتيجة':'السؤال التالي');
+      n.onclick=()=>{i++;show();scrollTo(0,0)};
+      n.scrollIntoView({block:'nearest'});
+    };
+    return b;
+  });
+}
+function end(){
+  el('div','big',`${score} / ${list.length}`);
+  if(wrong.length){const w=wrong;el('button','go',`راجع الأسئلة الغلط (${w.length})`).onclick=()=>start(mix(w))}
+  el('button','','ابدأ من الأول').onclick=()=>start(D);
+}
+start(D);
+</script>
+</body>
+</html>
